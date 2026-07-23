@@ -1,0 +1,51 @@
+route_id,source_warehouse,destination_city,destination_state,distance_km,estimated_hours,route_type,status
+R001,Bengaluru Central Hub,Mysuru,Karnataka,150,3.5,Intra-State,Active
+R002,Bengaluru Central Hub,Mangaluru,Karnataka,350,7.5,Intra-State,Active
+R003,Bengaluru Central Hub,Hubballi,Karnataka,410,8.5,Intra-State,Active
+R004,Bengaluru Central Hub,Belagavi,Karnataka,510,10.5,Intra-State,Active
+R005,Bengaluru Central Hub,Chennai,Tamil Nadu,345,7.0,Inter-State,Active
+R006,Bengaluru Central Hub,Hyderabad,Telangana,575,11.0,Inter-State,Active
+R007,Mumbai Mega Hub,Pune,Maharashtra,150,3.0,Intra-State,Active
+R008,Mumbai Mega Hub,Nashik,Maharashtra,170,3.5,Intra-State,Active
+R009,Mumbai Mega Hub,Nagpur,Maharashtra,835,15.5,Intra-State,Active
+R010,Mumbai Mega Hub,Ahmedabad,Gujarat,530,10.0,Inter-State,Active
+R011,Chennai South Hub,Coimbatore,Tamil Nadu,500,9.5,Intra-State,Active
+R012,Chennai South Hub,Madurai,Tamil Nadu,460,8.5,Intra-State,Active
+R013,Chennai South Hub,Trichy,Tamil Nadu,330,6.0,Intra-State,Active
+R014,Chennai South Hub,Tirupati,Andhra Pradesh,135,3.0,Inter-State,Active
+R015,Hyderabad Hub,Vijayawada,Andhra Pradesh,275,5.5,Inter-State,Active
+R016,Hyderabad Hub,Visakhapatnam,Andhra Pradesh,620,12.0,Inter-State,Active
+R017,Hyderabad Hub,Nagpur,Maharashtra,505,9.5,Inter-State,Active
+R018,Pune Distribution Center,Mumbai,Maharashtra,150,3.0,Intra-State,Active
+R019,Pune Distribution Center,Aurangabad,Maharashtra,235,5.0,Intra-State,Active
+R020,Pune Distribution Center,Goa,Goa,450,9.0,Inter-State,Active
+R021,Delhi North Hub,Jaipur,Rajasthan,280,5.5,Inter-State,Active
+R022,Delhi North Hub,Lucknow,Uttar Pradesh,555,10.5,Inter-State,Active
+R023,Delhi North Hub,Chandigarh,245,5.0,Inter-State,Active
+R024,Delhi North Hub,Dehradun,Uttarakhand,255,5.0,Inter-State,Active
+R025,Kolkata East Hub,Bhubaneswar,Odisha,440,8.5,Inter-State,Active
+R026,Kolkata East Hub,Patna,Bihar,585,11.0,Inter-State,Active
+R027,Kolkata East Hub,Ranchi,Jharkhand,400,8.0,Inter-State,Active
+R028,Ahmedabad Hub,Surat,Gujarat,270,5.0,Intra-State,Active
+R029,Ahmedabad Hub,Udaipur,Rajasthan,260,5.0,Inter-State,Active
+R030,Ahmedabad Hub,Indore,Madhya Pradesh,400,7.5,Inter-State,Active
+R031,Jaipur Hub,Agra,Uttar Pradesh,240,5.0,Inter-State,Active
+R032,Nagpur Central Hub,Bhopal,Madhya Pradesh,355,7.0,Inter-State,Active
+R033,Nagpur Central Hub,Raipur,Chhattisgarh,290,6.0,Inter-State,Active
+R034,Mysuru Hub,Bengaluru,Karnataka,150,3.5,Intra-State,Active
+R035,Mangaluru Hub,Bengaluru,Karnataka,350,7.5,Intra-State,Active
+R036,Hubballi Hub,Belagavi,Karnataka,100,2.0,Intra-State,Active
+R037,Belagavi Hub,Pune,Maharashtra,340,7.0,Inter-State,Active
+R038,Goa Hub,Mumbai,Maharashtra,590,11.5,Inter-State,Active
+R039,Bhopal Hub,Indore,Madhya Pradesh,190,4.0,Intra-State,Active
+R040,Ranchi Hub,Patna,Bihar,330,6.5,Inter-State,Active
+R041,Guwahati Hub,Siliguri,West Bengal,470,9.0,Inter-State,Active
+R042,Bengaluru Central Hub,Chennai,Tamil Nadu,345,7.0,Inter-State,Active
+R043,Hyderabad Hub,,Andhra Pradesh,280,5.5,Inter-State,Active
+R044,Delhi North Hub,Jaipur,Rajasthan,,5.5,Inter-State,Active
+R045,Mumbai Mega Hub,Pune,Maharashtra,150,3.0,Intra-State,Inactive
+R046,Bengaluru Central Hub,Mysuru,Karnataka,150,3.5,Intra-State,Active
+R047,Pune Distribution Center,Nashik,Maharashtra,210,4.5,Intra-State,Maintenance
+R048,Ahmedabad Hub,Surat,Gujarat,270,5.0,Intra-State,Active
+R049,Chennai South Hub,Coimbatore,Tamil Nadu,500,9.5,Intra-State,Active
+R050,Hyderabad Hub,Bengaluru,Karnataka,575,11.0,Inter-State,Active

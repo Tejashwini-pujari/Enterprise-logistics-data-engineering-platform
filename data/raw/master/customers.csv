@@ -1,0 +1,51 @@
+customer_id,customer_name,customer_type,city,state,pincode,priority,contact_number,status
+C001,Amazon India,E-Commerce,Bengaluru,Karnataka,560001,High,9876500001,Active
+C002,Flipkart,E-Commerce,Bengaluru,Karnataka,560002,High,9876500002,Active
+C003,Reliance Retail,Retail,Mumbai,Maharashtra,400001,High,9876500003,Active
+C004,DMart,Retail,Pune,Maharashtra,411001,Medium,9876500004,Active
+C005,BigBasket,E-Commerce,Bengaluru,Karnataka,560003,High,9876500005,Active
+C006,Blinkit,E-Commerce,Delhi,Delhi,110001,High,9876500006,Active
+C007,Zepto,E-Commerce,Mumbai,Maharashtra,400002,High,9876500007,Active
+C008,Myntra,Fashion,Bengaluru,Karnataka,560004,Medium,9876500008,Active
+C009,Ajio,Fashion,Mumbai,Maharashtra,400003,Medium,9876500009,Active
+C010,Decathlon,Retail,Bengaluru,Karnataka,560005,Medium,9876500010,Active
+C011,IKEA,Retail,Hyderabad,Telangana,500001,Medium,9876500011,Active
+C012,Croma,Electronics,Chennai,Tamil Nadu,600001,High,9876500012,Active
+C013,Vijay Sales,Electronics,Mumbai,Maharashtra,400004,Medium,9876500013,Active
+C014,More Supermarket,Retail,Hyderabad,Telangana,500002,Medium,9876500014,Active
+C015,Metro Cash & Carry,Wholesale,Bengaluru,Karnataka,560006,Low,9876500015,Inactive
+C016,Spencer's,Retail,Kolkata,West Bengal,700001,Medium,9876500016,Active
+C017,Star Bazaar,Retail,Pune,Maharashtra,411002,Medium,9876500017,Active
+C018,Nilgiris,Retail,Chennai,Tamil Nadu,600002,Low,9876500018,Active
+C019,FreshToHome,E-Commerce,Bengaluru,Karnataka,560007,Medium,9876500019,Active
+C020,Licious,E-Commerce,Bengaluru,Karnataka,560008,High,9876500020,Active
+C021,FirstCry,Retail,Pune,Maharashtra,411003,Medium,9876500021,Active
+C022,Meesho,E-Commerce,Bengaluru,Karnataka,560009,High,9876500022,Active
+C023,Nykaa,Fashion,Mumbai,Maharashtra,400005,Medium,9876500023,Active
+C024,Pepperfry,Furniture,Bengaluru,Karnataka,560010,Medium,9876500024,Active
+C025,Urban Ladder,Furniture,Bengaluru,Karnataka,560011,Medium,9876500025,Active
+C026,Tata 1mg,Healthcare,Gurugram,Haryana,122001,High,9876500026,Active
+C027,Netmeds,Healthcare,Chennai,Tamil Nadu,600003,Medium,9876500027,Active
+C028,Apollo Pharmacy,Healthcare,Hyderabad,Telangana,500003,High,9876500028,Active
+C029,MedPlus,Healthcare,Hyderabad,Telangana,500004,Medium,9876500029,Active
+C030,PharmEasy,Healthcare,Mumbai,Maharashtra,400006,High,9876500030,Active
+C031,JioMart,E-Commerce,Mumbai,Maharashtra,400007,High,9876500031,Active
+C032,BookMyShow,Entertainment,Bengaluru,Karnataka,560012,Low,9876500032,Active
+C033,Domino's,Food,Delhi,Delhi,110002,Medium,9876500033,Active
+C034,KFC,Food,Bengaluru,Karnataka,560013,Medium,9876500034,Active
+C035,Pizza Hut,Food,Chennai,Tamil Nadu,600004,Medium,9876500035,Active
+C036,Subway,Food,Pune,Maharashtra,411004,Low,9876500036,Active
+C037,McDonald's,Food,Mumbai,Maharashtra,400008,High,9876500037,Active
+C038,Burger King,Food,Bengaluru,Karnataka,560014,Medium,9876500038,Active
+C039,Chaayos,Food,Delhi,Delhi,110003,Low,,Active
+C040,Third Wave Coffee,Food,Bengaluru,Karnataka,560015,Medium,9876500040,Active
+C041,Cafe Coffee Day,Food,Bengaluru,Karnataka,560016,Medium,9876500041,Active
+C042,Amazon India,E-Commerce,Bengaluru,Karnataka,560001,High,9876500001,Active
+C043,Local Mart,Retail,,Karnataka,560017,Low,9876500043,Active
+C044,Future Retail,Retail,Mumbai,Maharashtra,,Medium,9876500044,Active
+C045,Reliance Retail,Retail,Mumbai,Maharashtra,400001,High,9876500003,Active
+C046,ABC Traders,Wholesale,Hubli,Karnataka,580020,Low,9876500046,Inactive
+C047,XYZ Stores,Retail,Belagavi,Karnataka,590001,Medium,9876500047,Active
+C048,Green Foods,Food,Mysuru,Karnataka,570001,Medium,9876500048,Active
+C049,Fresh Basket,Retail,Mangaluru,Karnataka,575001,Low,9876500049,Active
+C050,City Wholesale,Wholesale,Davanagere,Karnataka,577001,Medium,9876500050,Active

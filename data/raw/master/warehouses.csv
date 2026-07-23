@@ -1,0 +1,51 @@
+warehouse_id,warehouse_name,city,state,warehouse_type,capacity_tons,manager_name,status
+W001,Bengaluru Central Hub,Bengaluru,Karnataka,Distribution Center,25000,Rakesh Sharma,Active
+W002,Mumbai Mega Hub,Mumbai,Maharashtra,Distribution Center,30000,Priya Nair,Active
+W003,Chennai South Hub,Chennai,Tamil Nadu,Regional Warehouse,18000,Anil Kumar,Active
+W004,Hyderabad Hub,Hyderabad,Telangana,Regional Warehouse,20000,Sneha Patil,Active
+W005,Pune Distribution Center,Pune,Maharashtra,Distribution Center,22000,Rahul Joshi,Active
+W006,Delhi North Hub,Delhi,Delhi,Fulfillment Center,28000,Amit Verma,Active
+W007,Kolkata East Hub,Kolkata,West Bengal,Regional Warehouse,17000,Kiran Das,Active
+W008,Ahmedabad Hub,Ahmedabad,Gujarat,Distribution Center,21000,Deepak Shah,Active
+W009,Jaipur Hub,Jaipur,Rajasthan,Regional Warehouse,15000,Meena Gupta,Active
+W010,Kochi Hub,Kochi,Kerala,Fulfillment Center,14000,Vinod Menon,Active
+W011,Coimbatore Hub,Coimbatore,Tamil Nadu,Regional Warehouse,16000,Suresh Kumar,Active
+W012,Nagpur Central Hub,Nagpur,Maharashtra,Distribution Center,19000,Neha Kulkarni,Active
+W013,Indore Hub,Indore,Madhya Pradesh,Regional Warehouse,17500,Rohit Jain,Active
+W014,Bhubaneswar Hub,Bhubaneswar,Odisha,Fulfillment Center,14500,Sunil Mishra,Active
+W015,Lucknow Hub,Lucknow,Uttar Pradesh,Regional Warehouse,16500,Kavita Singh,Active
+W016,Patna Hub,Patna,Bihar,Fulfillment Center,13000,Rajesh Kumar,Active
+W017,Surat Hub,Surat,Gujarat,Distribution Center,18500,Harsh Patel,Active
+W018,Visakhapatnam Hub,Visakhapatnam,Andhra Pradesh,Regional Warehouse,17000,Pooja Rao,Active
+W019,Mysuru Hub,Mysuru,Karnataka,Fulfillment Center,12000,Arjun Gowda,Active
+W020,Mangaluru Hub,Mangaluru,Karnataka,Regional Warehouse,15000,Nisha Shetty,Active
+W021,Belagavi Hub,Belagavi,Karnataka,Regional Warehouse,14000,Ravi Patil,Active
+W022,Hubballi Hub,Hubballi,Karnataka,Fulfillment Center,13500,Shweta Kulkarni,Active
+W023,Nashik Hub,Nashik,Maharashtra,Regional Warehouse,16000,Ajay Deshmukh,Active
+W024,Aurangabad Hub,Aurangabad,Maharashtra,Fulfillment Center,14500,Prakash More,Active
+W025,Guwahati Hub,Guwahati,Assam,Regional Warehouse,15500,Ritu Bora,Active
+W026,Raipur Hub,Raipur,Chhattisgarh,Distribution Center,17500,Sameer Sahu,Active
+W027,Chandigarh Hub,Chandigarh,Chandigarh,Fulfillment Center,15000,Anjali Kapoor,Active
+W028,Jammu Hub,Jammu,Jammu & Kashmir,Regional Warehouse,12000,Rahul Singh,Active
+W029,Dehradun Hub,Dehradun,Uttarakhand,Fulfillment Center,13000,Akash Negi,Active
+W030,Ranchi Hub,Ranchi,Jharkhand,Regional Warehouse,14000,Manoj Kumar,Active
+W031,Agra Hub,Agra,Uttar Pradesh,Fulfillment Center,12500,Ritesh Sharma,Active
+W032,Gwalior Hub,Gwalior,Madhya Pradesh,Regional Warehouse,14500,Priyanka Tiwari,Active
+W033,Siliguri Hub,Siliguri,West Bengal,Fulfillment Center,11000,Santosh Roy,Active
+W034,Udaipur Hub,Udaipur,Rajasthan,Regional Warehouse,13500,Vikas Mehta,Active
+W035,Jodhpur Hub,Jodhpur,Rajasthan,Fulfillment Center,14000,Asha Rathore,Active
+W036,Tirupati Hub,Tirupati,Andhra Pradesh,Regional Warehouse,15000,Praveen Reddy,Active
+W037,Salem Hub,Salem,Tamil Nadu,Fulfillment Center,13000,Lakshmi Priya,Active
+W038,Madurai Hub,Madurai,Tamil Nadu,Regional Warehouse,14500,Aravind Kumar,Active
+W039,Vijayawada Hub,Vijayawada,Andhra Pradesh,Distribution Center,18000,Srinivas Rao,Active
+W040,Trichy Hub,Trichy,Tamil Nadu,Fulfillment Center,12500,Ramya Krishnan,Active
+W041,Dharwad Hub,Dharwad,Karnataka,Regional Warehouse,13500,Naveen Patil,Active
+W042,Bengaluru Backup Hub,Bengaluru,Karnataka,Distribution Center,25000,,Active
+W043,Mumbai Backup Hub,Mumbai,Maharashtra,Distribution Center,,Anita Joshi,Active
+W044,Old Chennai Hub,Chennai,Tamil Nadu,Regional Warehouse,15000,Suresh Kumar,Inactive
+W045,Hyderabad Overflow Hub,Hyderabad,Telangana,Fulfillment Center,17000,Sneha Patil,Active
+W046,Belagavi Hub,Belagavi,Karnataka,Regional Warehouse,14000,Ravi Patil,Active
+W047,Pune East Hub,Pune,Maharashtra,Fulfillment Center,14500,Ajit Pawar,Maintenance
+W048,Goa Hub,Panaji,Goa,Regional Warehouse,12000,Rohan Naik,Active
+W049,Shimla Hub,Shimla,Himachal Pradesh,Regional Warehouse,10000,Deepak Thakur,Active
+W050,Bhopal Hub,Bhopal,Madhya Pradesh,Distribution Center,16000,Karan Mishra,Active

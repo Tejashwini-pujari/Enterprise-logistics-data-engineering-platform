@@ -1,0 +1,51 @@
+traffic_id,timestamp,city,road_name,congestion_level,average_speed_kmph,incident_type,travel_time_minutes
+T001,2026-07-20 08:00:00,Bengaluru,Outer Ring Road,High,18,None,45
+T002,2026-07-20 08:10:00,Bengaluru,Hosur Road,Medium,32,None,28
+T003,2026-07-20 08:20:00,Mysuru,Bangalore-Mysore Road,Low,58,None,18
+T004,2026-07-20 08:30:00,Hubballi,PB Road,Medium,38,None,22
+T005,2026-07-20 08:40:00,Belagavi,Goa Highway,High,20,Accident,42
+T006,2026-07-20 08:50:00,Mangaluru,NH66,High,24,Road Work,39
+T007,2026-07-20 09:00:00,Tumakuru,NH48,Low,62,None,16
+T008,2026-07-20 09:10:00,Davanagere,PB Road,Medium,40,None,21
+T009,2026-07-20 09:20:00,Shivamogga,SH57,Low,55,None,17
+T010,2026-07-20 09:30:00,Ballari,NH50,Medium,36,None,23
+T011,2026-07-20 09:40:00,Vijayapura,NH52,Low,65,None,15
+T012,2026-07-20 09:50:00,Kalaburagi,NH150,Medium,39,None,22
+T013,2026-07-20 10:00:00,Udupi,NH66,High,22,Flooding,40
+T014,2026-07-20 10:10:00,Hassan,NH75,Medium,41,None,20
+T015,2026-07-20 10:20:00,Kolar,NH75,Low,59,None,18
+T016,2026-07-20 10:30:00,Raichur,NH167,High,,Accident,38
+T017,2026-07-20 10:40:00,Bidar,NH65,Medium,37,,21
+T018,2026-07-20 10:50:00,Gadag,NH67,Low,60,None,
+T019,2026-07-20 11:00:00,Koppal,NH50,,42,None,22
+T020,2026-07-20 11:10:00,Mandya,SH17,Medium,39,None,20
+T021,2026-07-20 11:20:00,Bengaluru,Outer Ring Road,High,180,None,45
+T022,2026-07-20 11:30:00,Mysuru,Bangalore-Mysore Road,Low,-10,None,18
+T023,2026-07-20 11:40:00,Hubballi,PB Road,Medium,35,Vehicle Breakdown,23
+T024,2026-07-20 11:50:00,Belagavi,Goa Highway,High,20,Accident,42
+T025,2026-07-20 12:00:00,Mangaluru,NH66,High,24,Road Work,39
+T026,2026-07-20 12:10:00,Dharwad,NH48,Medium,42,None,20
+T027,2026-07-20 12:20:00,Chitradurga,NH50,Low,61,None,16
+T028,2026-07-20 12:30:00,Karwar,NH66,High,23,Road Work,41
+T029,2026-07-20 12:40:00,Madikeri,SH27,Medium,36,Fog,25
+T030,2026-07-20 12:50:00,Bagalkot,NH52,Low,63,None,15
+T031,2026-07-20 13:00:00,Yadgir,NH167,Medium,39,None,22
+T032,2026-07-20 13:10:00,Ramanagara,NH275,High,19,Accident,44
+T033,2026-07-20 13:20:00,Chamarajanagar,SH80,Low,58,None,17
+T034,2026-07-20 13:30:00,Haveri,NH48,Medium,41,None,20
+T035,2026-07-20 13:40:00,Kodagu,SH88,High,21,Heavy Rain,38
+T036,2026-07-20 13:50:00,Vijayanagara,NH50,Medium,,None,24
+T037,2026-07-20 14:00:00,Gokak,NH4,Low,60,,16
+T038,2026-07-20 14:10:00,Nippani,NH48,High,18,Accident,
+T039,2026-07-20 14:20:00,Sirsi,SH20,,34,None,22
+T040,2026-07-20 14:30:00,Hosapete,NH50,Medium,40,None,20
+T041,2026-07-20 14:40:00,Bengaluru,Airport Road,High,165,None,50
+T042,2026-07-20 14:50:00,Mysuru,Ring Road,Low,-5,None,18
+T043,2026-07-20 15:00:00,Hubballi,PB Road,Medium,38,Vehicle Breakdown,23
+T044,2026-07-20 15:10:00,Belagavi,Goa Highway,High,20,Accident,42
+T045,2026-07-20 15:20:00,Mangaluru,NH66,High,24,Road Work,39
+T046,2026-07-20 15:30:00,Dharwad,NH48,Medium,42,None,20
+T047,2026-07-20 15:40:00,Karwar,NH66,High,23,Road Work,41
+T048,2026-07-20 15:50:00,Ballari,NH50,Medium,37,None,22
+T049,2026-07-20 16:00:00,Tumakuru,NH48,Low,60,None,17
+T050,2026-07-20 16:10:00,Udupi,NH66,High,22,Flooding,40

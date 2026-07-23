@@ -1,0 +1,51 @@
+vehicle_id,vehicle_number,vehicle_type,capacity_kg,fuel_type,model,manufacture_year,status
+V001,KA01AB1001,Truck,12000,Diesel,Tata Prima 3128,2020,Active
+V002,KA01AB1002,Truck,15000,Diesel,Ashok Leyland 4220,2019,Active
+V003,KA01AB1003,Van,2500,Diesel,Tata Ace Gold,2021,Active
+V004,KA01AB1004,Mini Truck,3500,Diesel,Mahindra Furio 7,2022,Active
+V005,KA01AB1005,Truck,18000,Diesel,BharatBenz 2823,2018,Maintenance
+V006,KA01AB1006,Van,2000,CNG,Maruti Eeco Cargo,2023,Active
+V007,KA01AB1007,Truck,16000,Diesel,Eicher Pro 6048,2020,Active
+V008,KA01AB1008,Mini Truck,3000,Diesel,Ashok Dost+,2021,Active
+V009,KA01AB1009,Truck,14000,Diesel,Tata Signa 2818,2019,Active
+V010,KA01AB1010,Van,2200,Electric,Switch Mobility EV,2024,Active
+V011,KA01AB1011,Truck,17000,Diesel,BharatBenz 3523,2021,Active
+V012,KA01AB1012,Mini Truck,3200,Diesel,Eicher Pro 2049,2022,Active
+V013,KA01AB1013,Truck,15000,Diesel,Tata Ultra 1918,2019,Active
+V014,KA01AB1014,Van,2400,CNG,Ashok Bada Dost,2023,Active
+V015,KA01AB1015,Truck,13000,Diesel,Eicher Pro 3019,2020,Inactive
+V016,KA01AB1016,Truck,18000,Diesel,BharatBenz 2823,2018,Active
+V017,KA01AB1017,Mini Truck,3500,Diesel,Tata Intra V50,2022,Active
+V018,KA01AB1018,Van,2500,CNG,Maruti Super Carry,2021,Active
+V019,KA01AB1019,Truck,14000,Diesel,Tata Prima 3128,2020,Active
+V020,KA01AB1020,Truck,16000,Diesel,Ashok Leyland 4220,2019,Active
+V021,KA01AB1021,Truck,15000,Diesel,BharatBenz 3523,2021,Active
+V022,KA01AB1022,Van,2200,Electric,Switch Mobility EV,2024,Active
+V023,KA01AB1023,Mini Truck,3000,Diesel,Tata Ace Gold,2023,Active
+V024,KA01AB1024,Truck,17000,Diesel,Eicher Pro 6048,2020,Active
+V025,KA01AB1025,Truck,18000,Diesel,Tata Signa 2818,2019,Active
+V026,KA01AB1026,Truck,16000,Diesel,BharatBenz 2823,2018,Active
+V027,KA01AB1027,Van,2500,CNG,Maruti Eeco Cargo,2022,Active
+V028,KA01AB1028,Mini Truck,3500,Diesel,,2023,Active
+V029,KA01AB1029,Truck,14000,Diesel,Eicher Pro 3019,2020,Active
+V030,KA01AB1030,Truck,,Diesel,Tata Prima 3128,2021,Active
+V031,KA01AB1031,Van,2200,Electric,Switch Mobility EV,2024,Active
+V032,KA01AB1032,Truck,17000,Diesel,Ashok Leyland 4220,2019,Maintenance
+V033,KA01AB1033,Mini Truck,3000,Diesel,Tata Intra V50,2022,Active
+V034,KA01AB1034,Truck,18000,Diesel,BharatBenz 3523,2021,Active
+V035,KA01AB1035,Truck,15000,Diesel,Tata Ultra 1918,2020,Active
+V036,KA01AB1036,Van,2400,CNG,Ashok Bada Dost,2023,Active
+V037,KA01AB1037,Truck,13000,Diesel,Eicher Pro 6048,2018,Inactive
+V038,KA01AB1038,Mini Truck,3200,Diesel,Tata Ace Gold,2022,Active
+V039,KA01AB1039,Truck,17000,Diesel,BharatBenz 2823,2020,Active
+V040,KA01AB1040,Van,2500,CNG,Maruti Super Carry,2021,Active
+V041,KA01AB1041,Truck,16000,Diesel,Tata Prima 3128,2019,Active
+V042,KA01AB1042,Truck,18000,Diesel,Ashok Leyland 4220,2020,Active
+V043,KA01AB1043,Mini Truck,3500,Diesel,Eicher Pro 2049,2023,Active
+V044,KA01AB1044,Truck,15000,Diesel,BharatBenz 3523,2022,Active
+V045,KA01AB1045,Van,2200,Electric,,2024,Active
+V046,KA01AB1046,Truck,17000,Diesel,Tata Signa 2818,2021,Maintenance
+V047,KA01AB1047,Truck,14000,Diesel,Eicher Pro 3019,2019,Active
+V048,KA01AB1048,Mini Truck,3000,Diesel,Tata Intra V50,2023,Active
+V049,KA01AB1049,Truck,16000,Diesel,BharatBenz 2823,2020,Active
+V050,KA01AB1025,Truck,18000,Diesel,Tata Signa 2818,2019,Active
